@@ -1,0 +1,5 @@
+.venv/
+warranty_claims/attachments/
+warranty_claims/emails_json/
+gmail_jsons/
+warranty_claims.zip
